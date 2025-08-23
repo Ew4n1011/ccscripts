@@ -1,6 +1,6 @@
 local monitor, drive, surface, screen, width, height, font, buttons
 
-MAINFRAME_ID = 57
+MAINFRAME_ID = 1
 PAYOUT_FEE = 5
 
 local currencyValues = {
