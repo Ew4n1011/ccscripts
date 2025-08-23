@@ -27,7 +27,7 @@ while true do
 	turtle.dropUp()
 	local player = drive.getDiskID()
 	addPlayer(player, input)
-	drive.setDiskLabel("Tarjeta MACARRONES de "input..)
+	drive.setDiskLabel("Tarjeta MACARRONES de " .. input .. " - 0€")
 	local filePath = fs.combine(drive.getMountPath(), "bal")
 	file = fs.open(filePath, "w")
 	file.write("0")
